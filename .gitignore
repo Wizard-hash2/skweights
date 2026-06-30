@@ -1,0 +1,17 @@
+# Created by pytest automatically.
+
+# Virtual environments
+v/
+venv/
+env/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
